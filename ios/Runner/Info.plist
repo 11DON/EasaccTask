@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- GOOGLE SIGN-IN -->
+  <key>CFBundleURLTypes</key>
+  <array>
+    <!-- Google -->
+    <dict>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>com.googleusercontent.apps.765664406964-hnidsrrtst9foli1rjplhfmmjgjmk11q</string>
+      </array>
+    </dict>
+
+    <!-- Facebook -->
+    <dict>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>fb2045222299663206</string>
+      </array>
+    </dict>
+  </array>
+
+  <!-- LSApplicationQueriesSchemes -->
+  <key>LSApplicationQueriesSchemes</key>
+  <array>
+    <!-- Google -->
+    <string>google</string>
+    <string>com.google</string>
+
+    <!-- Facebook -->
+    <string>fb</string>
+    <string>fbapi</string>
+    <string>fbauth2</string>
+    <string>fb-messenger-share-api</string>
+  </array>
+
+  <!-- FACEBOOK LOGIN -->
+  <key>FacebookAppID</key>
+  <string>2045222299663206</string>
+  <key>FacebookClientToken</key>
+  <string>2bcacaa2673d60f9b0ef393ce59e09c1</string>
+  <key>FacebookDisplayName</key>
+  <string>Isaacc Task</string>
+
+  <!-- BLE & Location permissions -->
+  <key>NSBluetoothAlwaysUsageDescription</key>
+  <string>Need BLE permission</string>
+  <key>NSBluetoothPeripheralUsageDescription</key>
+  <string>Need BLE permission</string>
+  <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+  <string>Need Location permission</string>
+  <key>NSLocationAlwaysUsageDescription</key>
+  <string>Need Location permission</string>
+  <key>NSLocationWhenInUseUsageDescription</key>
+  <string>Need Location permission</string>
+
+  <!-- App metadata -->
+  <key>CFBundleDevelopmentRegion</key>
+  <string>$(DEVELOPMENT_LANGUAGE)</string>
+  <key>CFBundleDisplayName</key>
+  <string>Isaacc Task</string>
+  <key>CFBundleExecutable</key>
+  <string>$(EXECUTABLE_NAME)</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.example.isaaccTask</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>isaacc_task</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>$(FLUTTER_BUILD_NAME)</string>
+  <key>CFBundleSignature</key>
+  <string>????</string>
+  <key>CFBundleVersion</key>
+  <string>$(FLUTTER_BUILD_NUMBER)</string>
+  <key>LSRequiresIPhoneOS</key>
+  <true/>
+  <key>UILaunchStoryboardName</key>
+  <string>LaunchScreen</string>
+  <key>UIMainStoryboardFile</key>
+  <string>Main</string>
+  <key>UISupportedInterfaceOrientations</key>
+  <array>
+    <string>UIInterfaceOrientationPortrait</string>
+    <string>UIInterfaceOrientationLandscapeLeft</string>
+    <string>UIInterfaceOrientationLandscapeRight</string>
+  </array>
+  <key>UISupportedInterfaceOrientations~ipad</key>
+  <array>
+    <string>UIInterfaceOrientationPortrait</string>
+    <string>UIInterfaceOrientationPortraitUpsideDown</string>
+    <string>UIInterfaceOrientationLandscapeLeft</string>
+    <string>UIInterfaceOrientationLandscapeRight</string>
+  </array>
+  <key>CADisableMinimumFrameDurationOnPhone</key>
+  <true/>
+  <key>UIApplicationSupportsIndirectInputEvents</key>
+  <true/>
+</dict>
+</plist>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">isaacc_task</string>
+
+    <!-- Facebook Login configuration -->
+    <string name="facebook_app_id">1148651407420659</string>
+    <string name="facebook_client_token">509582aa44390ffc294476174fab88cb</string>
+</resources>
